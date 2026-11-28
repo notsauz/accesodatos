@@ -1,5 +1,7 @@
 # Acceso a datos | API PHP
 
+[![Comprobaciones automáticas](https://github.com/notsauz/accesodatos/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/notsauz/accesodatos/actions/workflows/checks.yml)
+
 Proyecto académico de desarrollo de una API para gestionar empleados, departamentos y competencias (skills), con una arquitectura organizada en modelos, vistas y controladores.
 
 ## Tecnologías
